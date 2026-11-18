@@ -2,4 +2,4 @@
 {"dg-publish":true,"permalink":"/campaigns/cultura/raout/","dg-note-properties":{}}
 ---
 
-dragonborn king of [[Tiernonicon/Articles/Hadim\|Hadim]]
+dragonborn king of [[DM/Articles/Hadim\|DM/Articles/Hadim]]
