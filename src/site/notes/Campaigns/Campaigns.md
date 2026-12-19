@@ -3,4 +3,5 @@
 ---
 
 Hello, please only look at campaigns you are playing in!
-Currently: [[Campaigns/Cultura\|Cultura]]
+Ongoing:  [[Timely intervention\|Timely intervention]]
+Previous: [[Campaigns/The closed gate of Zarjesh\|The closed gate of Zarjesh]]
